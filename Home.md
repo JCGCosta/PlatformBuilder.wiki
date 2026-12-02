@@ -18,7 +18,7 @@
 | 8 | [Running and Results](8-Running-and-Results) | RUN/STOP, the terminal (Output Console), expected results |
 | 9 | [Troubleshooting](9-Troubleshooting) | Common errors and how to read the logs |
 
-## The 30-second workflow
+## The workflow
 
 ```
 Concept packages (.ttl + .py)  ──►  Canvas (drag, connect)  ──►  RUN  ──►  API + Web UI
