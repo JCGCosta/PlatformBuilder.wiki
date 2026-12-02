@@ -36,9 +36,7 @@ The window has a header, a central area and a status bar.
 | **Admin panel** | Project explorer and code editor, to write concepts. |
 | **Status bar** | Short messages, e.g. `Admin Mode Active` or `Number of Matching Business Models: N`. |
 
-> 📷 **IMAGE PLACEHOLDER** – `images/getting-started-window.png`: the window with the areas labelled (header, toolbar, toolbox, canvas, Output Console, status bar).
->
-> `![Main window](images/getting-started-window.png)`
+![Main window](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/getting-started-window.png)
 
 ### Toolbar (User panel)
 

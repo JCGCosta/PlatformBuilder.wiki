@@ -9,9 +9,7 @@ Click **Settings** in the toolbar to open the configuration of the tool itself (
 
 Press **OK** to close the dialog. The Output Console logs `Settings updated.`
 
-> 📷 **IMAGE PLACEHOLDER** – `images/settings-dialog.png`: the Settings dialog, plus the same window in a light and a dark theme.
->
-> `![Settings](images/settings-dialog.png)`
+![Settings](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/settings-dialog.png)
 
 ## Other places where the tool keeps configuration
 

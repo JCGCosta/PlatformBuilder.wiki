@@ -2,9 +2,7 @@
 
 **Platform Builder** is a desktop IDE that turns your own Python code into a web platform: you describe functions as *concepts*, wire them together on a canvas, and it generates a REST API and a web UI for the resulting pipelines.
 
-> 📷 **IMAGE PLACEHOLDER** – `images/home-overview.png`: screenshot of the main window (User panel, with a few concepts connected).
->
-> `![Platform Builder overview](images/home-overview.png)`
+![Platform Builder overview](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/home-overview.png)
 
 ## Tutorial index
 

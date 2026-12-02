@@ -10,9 +10,7 @@ A **project** is a folder on your disk. Everything the tool needs for your platf
 
 > ⚠️ The folder **must be empty**. If it is not, the tool refuses with *"The folder must be empty to create a new project."*
 
-> 📷 **IMAGE PLACEHOLDER** – `images/project-new.png`: the *New Project* folder picker and the header after creation.
->
-> `![New project](images/project-new.png)`
+![New project](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/project-new.png)
 
 ## What is inside the project folder
 
@@ -45,9 +43,7 @@ Platform Builder also remembers, per machine, the last opened project and the ca
 
 **Project ▾ → Load Project**, then pick the `.pbproj` file. The tool validates it, reloads every registered package, redraws the canvas and restores the scroll position. If the file is corrupted or missing required fields you get an error dialog describing the problem.
 
-> 📷 **IMAGE PLACEHOLDER** – `images/project-load.png`: the *Load Project* dialog showing the `.pbproj` filter.
->
-> `![Load project](images/project-load.png)`
+![Load project](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/project-load.png)
 
 ## Project actions require an active project
 

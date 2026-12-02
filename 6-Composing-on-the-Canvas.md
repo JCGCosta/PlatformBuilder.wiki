@@ -10,9 +10,7 @@ The canvas (User panel) is where concepts become **pipelines**.
 
 You can drop the **same concept several times**; each copy gets its own instance number (`Name`, `Name#2`, `Name#3`, …). All instances share the same `.ttl`/`.py`, so they are **one endpoint** in the API – only the node repeats.
 
-> 📷 **IMAGE PLACEHOLDER** – `images/canvas-drag-drop.png`: dragging a concept from the toolbox onto the canvas.
->
-> `![Drag and drop](images/canvas-drag-drop.png)`
+![Drag and drop](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/canvas-drag-drop.png)
 
 ## Connect concepts
 
@@ -28,9 +26,7 @@ A link is accepted only when:
 
 Incompatible links are simply refused.
 
-> 📷 **IMAGE PLACEHOLDER** – `images/canvas-connect.png`: a connection being dragged, with compatible ports highlighted.
->
-> `![Connecting](images/canvas-connect.png)`
+![Connecting](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/canvas-connect.png)
 
 ### Port colours
 
@@ -82,6 +78,4 @@ Concepts that are wired together form a **pipeline** (a *business model*). They 
 - The status bar counts your pipelines.
 - Don't forget to **Project ▾ → Save Project**.
 
-> 📷 **IMAGE PLACEHOLDER** – `images/canvas-full-pipeline.png`: a complete pipeline (e.g. data source → processing → Graph and Table).
->
-> `![Full pipeline](images/canvas-full-pipeline.png)`
+![Full pipeline](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/canvas-full-pipeline.png)

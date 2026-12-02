@@ -13,9 +13,7 @@ Platform Builder knows nothing about your domain: a simulator, an optimiser, a d
 
 A `.ttl` is recognised as a concept when it contains an individual that has `bm:hasExternalCode`.
 
-> 📷 **IMAGE PLACEHOLDER** – `images/concept-node.png`: a concept node on the canvas, with its inputs (left) and outputs (right) coloured by type.
->
-> `![Concept node](images/concept-node.png)`
+![Concept node](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/concept-node.png)
 
 ## What is a package?
 
@@ -56,9 +54,7 @@ Rules of thumb:
 
 If nothing is found you get *"No concepts found – no ontology under the selected folder declares a business model"*.
 
-> 📷 **IMAGE PLACEHOLDER** – `images/package-load.png`: the toolbox tree (package ▸ folder ▸ concept) after loading a package.
->
-> `![Loaded package](images/package-load.png)`
+![Loaded package](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/package-load.png)
 
 Loading a package that is already in the project **refreshes its copy**.
 

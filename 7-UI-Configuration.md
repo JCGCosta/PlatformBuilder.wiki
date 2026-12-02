@@ -2,9 +2,7 @@
 
 The **UI Config** button edits the texts and layout of the **generated web UI** (not the desktop tool). It needs an open project. The values are saved in `<project>/ui_config.json` and **applied the next time you press RUN**.
 
-> 📷 **IMAGE PLACEHOLDER** – `images/ui-config-dialog.png`: the UI Config dialog.
->
-> `![UI Config dialog](images/ui-config-dialog.png)`
+![UI Config dialog](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/ui-config-dialog.png)
 
 ## Parameters
 
@@ -41,6 +39,4 @@ You can edit this file by hand too: unknown keys and values of the wrong type ar
 
 When saved, the Output Console prints `UI settings saved to <path>. They apply the next time the UI is generated (RUN).`
 
-> 📷 **IMAGE PLACEHOLDER** – `images/ui-config-result.png`: the generated web UI showing the customised title, footer and sidebar.
->
-> `![Customised UI](images/ui-config-result.png)`
+![Customised UI](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/ui-config-result.png)

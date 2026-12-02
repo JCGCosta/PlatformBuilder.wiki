@@ -15,9 +15,7 @@
 
 4. Confirm. The button turns red and reads **STOP**.
 
-> 📷 **IMAGE PLACEHOLDER** – `images/run-dialog.png`: the Run dialog and the red STOP button.
->
-> `![Run dialog](images/run-dialog.png)`
+![Run dialog](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/run-dialog.png)
 
 ### What gets generated
 
@@ -52,9 +50,7 @@ Warnings you may see:
 
 The UI's own progress is also written to `src/generated/ui/ui.log`.
 
-> 📷 **IMAGE PLACEHOLDER** – `images/run-console.png`: the Output Console after a successful RUN.
->
-> `![Output console](images/run-console.png)`
+![Output console](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/run-console.png)
 
 ## Using the generated platform
 
@@ -69,13 +65,29 @@ The UI's own progress is also written to `src/generated/ui/ui.log`.
 - **Success:** every step returns `status: "OK"` and the Graph/Table/Text/Image blocks show their data.
 - **Failure:** the step that returned `{"status": "ERROR", "desc": "…"}` shows its `desc` – this is the message you wrote in the `.py`.
 
-> 📷 **IMAGE PLACEHOLDER** – `images/run-ui-inputs.png`: the web UI asking for the exposed inputs.
+![UI inputs](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/run-ui-inputs.png)
 >
-> `![UI inputs](images/run-ui-inputs.png)`
->
-> 📷 **IMAGE PLACEHOLDER** – `images/run-ui-results.png`: the web UI showing the results (graph / table).
->
-> `![UI results](images/run-ui-results.png)`
+After you press **Run**, the step bar at the top of the view shows each concept with a ✔ and the **time it took** (e.g. `0.430 s`). Below the **Run** button, the **Visualizations** section shows each UI object you attached; every one has a **Raw** tab with the underlying data.
+
+![Pipeline executed: inputs, step timings and Run button](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/run-ui-results1.png)
+
+**Graph** – line, bar, scatter or pie charts built from a `dict` or a list of records:
+
+![Graph results](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/run-ui-results2.png)
+
+**Table** – a list of records, one row per item:
+
+![Table results](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/run-ui-results3.png)
+
+**Text** and **Image** – a text summary and a base64 image (here a heat map):
+
+![Text and image results](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/run-ui-results4.png)
+
+Another image output (a network topology):
+
+![Image result](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/run-ui-results5.png)
+
+At the end, the **Results** section lists every concept with its execution time; expand one to see its raw output.
 
 ## STOP
 

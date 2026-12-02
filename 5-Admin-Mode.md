@@ -4,9 +4,7 @@ The **Admin mode** is where concepts are written. Toggle it with the **Switch to
 
 > If there are unsaved files in the editor when you leave, you will be asked what to do with them.
 
-> 📷 **IMAGE PLACEHOLDER** – `images/admin-overview.png`: the Admin panel – Project Explorer on the left, editor with tabs on the right.
->
-> `![Admin mode](images/admin-overview.png)`
+![Admin mode](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/admin-overview.png)
 
 ## The panels
 
@@ -110,9 +108,7 @@ df = pd.read_csv(file_path)
 
 There is **nothing special to do**. If an output of concept A is connected to an input of concept B on the canvas, B simply finds that value in `data.params` under the name of the input – exactly as if the user had typed it.
 
-> 📷 **IMAGE PLACEHOLDER** – `images/admin-ttl-and-py.png`: a `.ttl` and its `.py` open side by side in the editor tabs.
->
-> `![ttl and py](images/admin-ttl-and-py.png)`
+![ttl and py](https://raw.githubusercontent.com/wiki/JCGCosta/PlatformBuilder/images/admin-ttl-and-py.png)
 
 ## Saving and syntax checks
 
